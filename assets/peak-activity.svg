@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="title desc">
   <title id="title">Peak GitHub activity</title>
-  <desc id="desc">October 2024 was the strongest public GitHub activity period: 382 contributions, 1789 contributions in 2024, and a 70 contribution peak day on 2024-10-11.</desc>
+  <desc id="desc">December 2026 is the strongest GitHub activity period: 887 contributions by 26 December, 1853 contributions in 2026, and a 90 contribution peak day on 2026-12-12.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0f172a" />
@@ -24,22 +24,22 @@
   <circle cx="760" cy="-25" r="150" fill="#2563eb" opacity="0.12" />
   <circle cx="120" cy="200" r="140" fill="#22c55e" opacity="0.10" />
   <text x="38" y="44" fill="#93c5fd" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">PEAK GITHUB ACTIVITY</text>
-  <text x="38" y="82" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="32" font-weight="800">October 2024</text>
-  <text x="38" y="112" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16">Strongest public contribution period across recent years.</text>
+  <text x="38" y="82" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="32" font-weight="800">December 2026</text>
+  <text x="38" y="112" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16">Strongest contribution period across recent years.</text>
   <g transform="translate(38 132)">
     <rect x="0" y="0" width="520" height="12" rx="6" fill="#1e293b" />
     <rect x="0" y="0" width="382" height="12" rx="6" fill="url(#bar)" filter="url(#glow)" />
-    <text x="0" y="36" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">382 contributions in the month</text>
+    <text x="0" y="36" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">887 contributions by 26 December</text>
   </g>
   <g transform="translate(600 48)">
     <rect x="0" y="0" width="116" height="94" rx="14" fill="#111827" stroke="#334155" />
-    <text x="58" y="38" text-anchor="middle" fill="#22c55e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="30" font-weight="800">1,789</text>
-    <text x="58" y="64" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">2024 total</text>
+    <text x="58" y="38" text-anchor="middle" fill="#22c55e" font-family="Segoe UI, Ubuntu, sans-serif" font-size="30" font-weight="800">1,853</text>
+    <text x="58" y="64" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">2026 total</text>
   </g>
   <g transform="translate(742 48)">
     <rect x="0" y="0" width="116" height="94" rx="14" fill="#111827" stroke="#334155" />
-    <text x="58" y="38" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="30" font-weight="800">70</text>
+    <text x="58" y="38" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="30" font-weight="800">90</text>
     <text x="58" y="64" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13">peak day</text>
-    <text x="58" y="82" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">2024-10-11</text>
+    <text x="58" y="82" text-anchor="middle" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">2026-12-12</text>
   </g>
 </svg>
